@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: sfu
+
+server:
+  port: 9090
+
+open-vidu:
+  url: "http://localhost:7880"
+  key: "devkey"
+  secret: "secret"
